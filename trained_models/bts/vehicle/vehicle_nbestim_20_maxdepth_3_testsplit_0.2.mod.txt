@@ -1,0 +1,1088 @@
+booster[0]:
+0:[f9<172.5] yes=1,no=2,missing=1
+	1:[f10<180.5] yes=3,no=4,missing=3
+		3:[f9<135.5] yes=7,no=8,missing=7
+			7:leaf=0.0563535951
+			8:leaf=-0.163480759
+		4:[f5<6.5] yes=9,no=10,missing=9
+			9:leaf=-0.16097562
+			10:leaf=0.115287527
+	2:[f0<105.5] yes=5,no=6,missing=5
+		5:leaf=0.4909091
+		6:[f0<108.5] yes=11,no=12,missing=11
+			11:leaf=0.0352941193
+			12:leaf=-0.105882362
+booster[1]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f5<7.5] yes=3,no=4,missing=3
+		3:[f13<68.5] yes=7,no=8,missing=7
+			7:leaf=0.128571436
+			8:leaf=-0.161739141
+		4:[f1<54.5] yes=9,no=10,missing=9
+			9:leaf=0.252117276
+			10:leaf=-0.0656934381
+	2:[f9<136.5] yes=5,no=6,missing=5
+		5:[f12<148.5] yes=11,no=12,missing=11
+			11:leaf=-0.00185758516
+			12:leaf=0.274576277
+		6:[f5<5.5] yes=13,no=14,missing=13
+			13:leaf=0.120000005
+			14:leaf=-0.175497711
+booster[2]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f7<46.5] yes=3,no=4,missing=3
+		3:[f14<10.5] yes=7,no=8,missing=7
+			7:leaf=0.454269439
+			8:leaf=0.0139534893
+		4:[f1<43.5] yes=9,no=10,missing=9
+			9:leaf=-0.194306061
+			10:leaf=0.0352941193
+	2:[f16<181.5] yes=5,no=6,missing=5
+		5:[f1<41] yes=11,no=12,missing=11
+			11:leaf=-0.105882362
+			12:leaf=0.504000008
+		6:[f17<191.5] yes=13,no=14,missing=13
+			13:leaf=0.0193548389
+			14:leaf=-0.193916351
+booster[3]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f10<177.5] yes=3,no=4,missing=3
+		3:[f1<45] yes=7,no=8,missing=7
+			7:leaf=-0.144827589
+			8:leaf=0.391304374
+		4:leaf=-0.19836235
+	2:[f5<8.5] yes=5,no=6,missing=5
+		5:[f11<307.5] yes=9,no=10,missing=9
+			9:leaf=0.244897977
+			10:leaf=-0.178378388
+		6:[f17<190] yes=11,no=12,missing=11
+			11:leaf=-0.130434781
+			12:leaf=0.548497915
+booster[4]:
+0:[f2<90.5] yes=1,no=2,missing=1
+	1:[f9<135.5] yes=3,no=4,missing=3
+		3:[f0<81.5] yes=7,no=8,missing=7
+			7:leaf=0.433919102
+			8:leaf=0.0142571991
+		4:[f14<8.5] yes=9,no=10,missing=9
+			9:leaf=-0.160649702
+			10:leaf=-0.00249061896
+	2:[f0<104.5] yes=5,no=6,missing=5
+		5:[f5<7.5] yes=11,no=12,missing=11
+			11:leaf=-0.146874383
+			12:leaf=0.232669443
+		6:[f13<69.5] yes=13,no=14,missing=13
+			13:leaf=0.116025418
+			14:leaf=-0.134484529
+booster[5]:
+0:[f0<103.5] yes=1,no=2,missing=1
+	1:[f9<134.5] yes=3,no=4,missing=3
+		3:[f2<79] yes=7,no=8,missing=7
+			7:leaf=0.0246062931
+			8:leaf=0.293840408
+		4:[f7<41.5] yes=9,no=10,missing=9
+			9:leaf=0.019772796
+			10:leaf=-0.137885332
+	2:[f17<196.5] yes=5,no=6,missing=5
+		5:[f7<30.5] yes=11,no=12,missing=11
+			11:leaf=-0.169798657
+			12:leaf=0.162441775
+		6:[f13<69.5] yes=13,no=14,missing=13
+			13:leaf=0.149834171
+			14:leaf=0.400699228
+booster[6]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f11<305.5] yes=3,no=4,missing=3
+		3:[f12<168] yes=7,no=8,missing=7
+			7:leaf=-0.182575017
+			8:leaf=0.0445494503
+		4:[f4<63.5] yes=9,no=10,missing=9
+			9:leaf=0.142504424
+			10:leaf=0.361734509
+	2:[f17<190] yes=5,no=6,missing=5
+		5:[f1<41] yes=11,no=12,missing=11
+			11:leaf=-0.152108788
+			12:leaf=0.360604882
+		6:[f2<70.5] yes=13,no=14,missing=13
+			13:leaf=-0.0325863883
+			14:leaf=-0.186600387
+booster[7]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.185948506
+	2:[f5<7.5] yes=3,no=4,missing=3
+		3:[f11<285] yes=5,no=6,missing=5
+			5:leaf=0.163137853
+			6:leaf=-0.187212527
+		4:[f16<181.5] yes=7,no=8,missing=7
+			7:leaf=-0.160968617
+			8:leaf=0.286875427
+booster[8]:
+0:[f10<180.5] yes=1,no=2,missing=1
+	1:[f9<138.5] yes=3,no=4,missing=3
+		3:[f0<85.5] yes=7,no=8,missing=7
+			7:leaf=0.188431874
+			8:leaf=-0.0437454991
+		4:[f13<68.5] yes=9,no=10,missing=9
+			9:leaf=-0.0741620734
+			10:leaf=-0.173365474
+	2:[f5<6.5] yes=5,no=6,missing=5
+		5:[f0<89.5] yes=11,no=12,missing=11
+			11:leaf=0.17779839
+			12:leaf=-0.170411453
+		6:[f0<106.5] yes=13,no=14,missing=13
+			13:leaf=0.13045992
+			14:leaf=-0.0429048128
+booster[9]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f5<6.5] yes=3,no=4,missing=3
+		3:[f9<126.5] yes=7,no=8,missing=7
+			7:leaf=0.0507783182
+			8:leaf=-0.176492557
+		4:[f17<195.5] yes=9,no=10,missing=9
+			9:leaf=-0.0777939186
+			10:leaf=0.139173657
+	2:[f9<136.5] yes=5,no=6,missing=5
+		5:[f12<139.5] yes=11,no=12,missing=11
+			11:leaf=-0.0306807924
+			12:leaf=0.162310153
+		6:[f5<5.5] yes=13,no=14,missing=13
+			13:leaf=0.143238604
+			14:leaf=-0.151142895
+booster[10]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f11<298.5] yes=3,no=4,missing=3
+		3:leaf=-0.173748642
+		4:[f4<63.5] yes=7,no=8,missing=7
+			7:leaf=0.0932972804
+			8:leaf=0.273193806
+	2:[f17<191.5] yes=5,no=6,missing=5
+		5:[f1<40.5] yes=9,no=10,missing=9
+			9:leaf=-0.146075785
+			10:leaf=0.240979239
+		6:[f2<70.5] yes=11,no=12,missing=11
+			11:leaf=-0.0805712268
+			12:leaf=-0.177764967
+booster[11]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.177364498
+	2:[f5<8.5] yes=3,no=4,missing=3
+		3:[f6<139.5] yes=5,no=6,missing=5
+			5:leaf=0.156438082
+			6:leaf=-0.13587229
+		4:[f12<126] yes=7,no=8,missing=7
+			7:leaf=-0.146570012
+			8:leaf=0.262818336
+booster[12]:
+0:[f13<76.5] yes=1,no=2,missing=1
+	1:[f1<54.5] yes=3,no=4,missing=3
+		3:[f4<62.5] yes=7,no=8,missing=7
+			7:leaf=0.071222946
+			8:leaf=-0.0503740609
+		4:[f4<70.5] yes=9,no=10,missing=9
+			9:leaf=0.242605612
+			10:leaf=0.0252990667
+	2:[f16<178.5] yes=5,no=6,missing=5
+		5:[f0<82.5] yes=11,no=12,missing=11
+			11:leaf=0.326574415
+			12:leaf=-0.102412693
+		6:[f0<80.5] yes=13,no=14,missing=13
+			13:leaf=0.0261473302
+			14:leaf=-0.17178528
+booster[13]:
+0:[f14<12.5] yes=1,no=2,missing=1
+	1:[f13<72.5] yes=3,no=4,missing=3
+		3:[f10<173.5] yes=7,no=8,missing=7
+			7:leaf=-0.0795620531
+			8:leaf=0.0723131448
+		4:[f9<138.5] yes=9,no=10,missing=9
+			9:leaf=0.021198146
+			10:leaf=-0.130165353
+	2:[f16<198.5] yes=5,no=6,missing=5
+		5:[f3<183.5] yes=11,no=12,missing=11
+			11:leaf=0.0817685723
+			12:leaf=0.261391014
+		6:[f13<61.5] yes=13,no=14,missing=13
+			13:leaf=0.112101614
+			14:leaf=-0.152843982
+booster[14]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f11<298.5] yes=3,no=4,missing=3
+		3:leaf=-0.166718423
+		4:[f14<10.5] yes=7,no=8,missing=7
+			7:leaf=0.175090343
+			8:leaf=-0.0665594786
+	2:[f17<191.5] yes=5,no=6,missing=5
+		5:[f0<88.5] yes=9,no=10,missing=9
+			9:leaf=0.201640755
+			10:leaf=-0.140485272
+		6:[f2<70.5] yes=11,no=12,missing=11
+			11:leaf=-0.0681465417
+			12:leaf=-0.171450287
+booster[15]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.170881718
+	2:[f5<7.5] yes=3,no=4,missing=3
+		3:[f11<285] yes=5,no=6,missing=5
+			5:leaf=0.0926651359
+			6:leaf=-0.173103556
+		4:[f16<181.5] yes=7,no=8,missing=7
+			7:leaf=-0.144089147
+			8:leaf=0.177420571
+booster[16]:
+0:[f13<76.5] yes=1,no=2,missing=1
+	1:[f10<192.5] yes=3,no=4,missing=3
+		3:[f4<62.5] yes=7,no=8,missing=7
+			7:leaf=0.0568897277
+			8:leaf=-0.148041174
+		4:[f14<12.5] yes=9,no=10,missing=9
+			9:leaf=0.110979401
+			10:leaf=-0.0549760647
+	2:[f16<178.5] yes=5,no=6,missing=5
+		5:[f0<82.5] yes=11,no=12,missing=11
+			11:leaf=0.276948869
+			12:leaf=-0.0964320228
+		6:[f0<80.5] yes=13,no=14,missing=13
+			13:leaf=0.0299158338
+			14:leaf=-0.163254663
+booster[17]:
+0:[f13<74.5] yes=1,no=2,missing=1
+	1:[f4<68.5] yes=3,no=4,missing=3
+		3:[f10<176.5] yes=7,no=8,missing=7
+			7:leaf=-0.0283384193
+			8:leaf=0.0933786184
+		4:[f12<201.5] yes=9,no=10,missing=9
+			9:leaf=-0.178440526
+			10:leaf=0.044102557
+	2:[f9<138.5] yes=5,no=6,missing=5
+		5:[f11<262.5] yes=11,no=12,missing=11
+			11:leaf=-0.0615940951
+			12:leaf=0.233596757
+		6:[f15<2.5] yes=13,no=14,missing=13
+			13:leaf=-0.0758503228
+			14:leaf=-0.168166876
+booster[18]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f4<63.5] yes=3,no=4,missing=3
+		3:[f12<170.5] yes=7,no=8,missing=7
+			7:leaf=-0.166850194
+			8:leaf=0.128240466
+		4:[f15<23.5] yes=9,no=10,missing=9
+			9:leaf=0.208948806
+			10:leaf=-0.0515946783
+	2:[f2<70.5] yes=5,no=6,missing=5
+		5:[f6<141.5] yes=11,no=12,missing=11
+			11:leaf=-0.152148247
+			12:leaf=0.267785102
+		6:[f0<82.5] yes=13,no=14,missing=13
+			13:leaf=0.0210752264
+			14:leaf=-0.166888356
+booster[19]:
+0:[f10<179.5] yes=1,no=2,missing=1
+	1:[f0<86.5] yes=3,no=4,missing=3
+		3:[f17<195.5] yes=7,no=8,missing=7
+			7:leaf=-0.107928038
+			8:leaf=0.160731137
+		4:[f9<127.5] yes=9,no=10,missing=9
+			9:leaf=-0.102791749
+			10:leaf=0.147332162
+	2:[f3<242] yes=5,no=6,missing=5
+		5:[f3<147.5] yes=11,no=12,missing=11
+			11:leaf=0.0710226297
+			12:leaf=-0.168356866
+		6:leaf=0.127345204
+booster[20]:
+0:[f13<76.5] yes=1,no=2,missing=1
+	1:[f9<173.5] yes=3,no=4,missing=3
+		3:[f4<57.5] yes=7,no=8,missing=7
+			7:leaf=0.102846019
+			8:leaf=-0.000742759963
+		4:[f0<104.5] yes=9,no=10,missing=9
+			9:leaf=0.204799592
+			10:leaf=-0.00379358907
+	2:[f0<80.5] yes=5,no=6,missing=5
+		5:[f7<47.5] yes=11,no=12,missing=11
+			11:leaf=-0.130635515
+			12:leaf=0.254271537
+		6:[f16<177.5] yes=13,no=14,missing=13
+			13:leaf=0.0555841289
+			14:leaf=-0.156744078
+booster[21]:
+0:[f14<12.5] yes=1,no=2,missing=1
+	1:[f13<70.5] yes=3,no=4,missing=3
+		3:[f4<61.5] yes=7,no=8,missing=7
+			7:leaf=0.129746363
+			8:leaf=-0.0225636885
+		4:[f0<103.5] yes=9,no=10,missing=9
+			9:leaf=-0.0774772838
+			10:leaf=0.0565777197
+	2:[f15<12.5] yes=5,no=6,missing=5
+		5:[f12<212] yes=11,no=12,missing=11
+			11:leaf=0.00507413223
+			12:leaf=0.184074253
+		6:[f0<87.5] yes=13,no=14,missing=13
+			13:leaf=-0.10312999
+			14:leaf=0.221880347
+booster[22]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f4<63.5] yes=3,no=4,missing=3
+		3:[f13<74.5] yes=7,no=8,missing=7
+			7:leaf=-0.191166326
+			8:leaf=0.088782981
+		4:[f15<23.5] yes=9,no=10,missing=9
+			9:leaf=0.184139758
+			10:leaf=-0.0560741872
+	2:[f2<70.5] yes=5,no=6,missing=5
+		5:[f6<141.5] yes=11,no=12,missing=11
+			11:leaf=-0.144502118
+			12:leaf=0.238825023
+		6:[f0<82.5] yes=13,no=14,missing=13
+			13:leaf=0.0205444526
+			14:leaf=-0.162697956
+booster[23]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f10<177.5] yes=3,no=4,missing=3
+		3:[f1<45] yes=7,no=8,missing=7
+			7:leaf=-0.145657793
+			8:leaf=0.168608606
+		4:leaf=-0.163364857
+	2:[f0<86.5] yes=5,no=6,missing=5
+		5:[f6<124] yes=9,no=10,missing=9
+			9:leaf=0.136979818
+			10:leaf=-0.104135253
+		6:[f9<143.5] yes=11,no=12,missing=11
+			11:leaf=0.0428843535
+			12:leaf=0.186137825
+booster[24]:
+0:[f10<180.5] yes=1,no=2,missing=1
+	1:[f9<138.5] yes=3,no=4,missing=3
+		3:[f0<85.5] yes=7,no=8,missing=7
+			7:leaf=0.128375471
+			8:leaf=-0.0273990184
+		4:[f13<68.5] yes=9,no=10,missing=9
+			9:leaf=-0.0425277501
+			10:leaf=-0.154814601
+	2:[f13<76.5] yes=5,no=6,missing=5
+		5:[f17<194.5] yes=11,no=12,missing=11
+			11:leaf=0.200013071
+			12:leaf=0.0395429246
+		6:leaf=-0.144653991
+booster[25]:
+0:[f11<721.5] yes=1,no=2,missing=1
+	1:[f12<201.5] yes=3,no=4,missing=3
+		3:[f9<134.5] yes=5,no=6,missing=5
+			5:leaf=0.0710833371
+			6:leaf=-0.0422916338
+		4:[f17<195.5] yes=7,no=8,missing=7
+			7:leaf=-0.102844425
+			8:leaf=0.14419952
+	2:leaf=-0.170383707
+booster[26]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f4<63.5] yes=3,no=4,missing=3
+		3:[f1<41.5] yes=7,no=8,missing=7
+			7:leaf=-0.167408288
+			8:leaf=0.0846733972
+		4:[f2<79.5] yes=9,no=10,missing=9
+			9:leaf=0.187067136
+			10:leaf=0.0563644804
+	2:[f2<70.5] yes=5,no=6,missing=5
+		5:[f6<141.5] yes=11,no=12,missing=11
+			11:leaf=-0.138855934
+			12:leaf=0.21902585
+		6:[f0<82.5] yes=13,no=14,missing=13
+			13:leaf=0.0169612933
+			14:leaf=-0.159659207
+booster[27]:
+0:[f10<177.5] yes=1,no=2,missing=1
+	1:[f5<8.5] yes=3,no=4,missing=3
+		3:[f6<139.5] yes=7,no=8,missing=7
+			7:leaf=0.0861440897
+			8:leaf=-0.118554331
+		4:[f9<133] yes=9,no=10,missing=9
+			9:leaf=-0.0372784659
+			10:leaf=0.185719788
+	2:[f3<242] yes=5,no=6,missing=5
+		5:[f3<162.5] yes=11,no=12,missing=11
+			11:leaf=-0.0215442162
+			12:leaf=-0.162469834
+		6:leaf=0.100165136
+booster[28]:
+0:[f17<185.5] yes=1,no=2,missing=1
+	1:[f16<178.5] yes=3,no=4,missing=3
+		3:[f0<82.5] yes=7,no=8,missing=7
+			7:leaf=0.198433295
+			8:leaf=-0.093951501
+		4:leaf=-0.162855744
+	2:[f17<198.5] yes=5,no=6,missing=5
+		5:[f17<197.5] yes=9,no=10,missing=9
+			9:leaf=0.0357964374
+			10:leaf=0.152332157
+		6:[f13<67.5] yes=11,no=12,missing=11
+			11:leaf=0.0334158204
+			12:leaf=-0.114270933
+booster[29]:
+0:[f11<721.5] yes=1,no=2,missing=1
+	1:[f2<99] yes=3,no=4,missing=3
+		3:[f9<136.5] yes=5,no=6,missing=5
+			5:leaf=0.0544778518
+			6:leaf=-0.0519021675
+		4:[f17<195.5] yes=7,no=8,missing=7
+			7:leaf=-0.115634486
+			8:leaf=0.103287749
+	2:leaf=-0.163609684
+booster[30]:
+0:[f5<7.5] yes=1,no=2,missing=1
+	1:[f4<66.5] yes=3,no=4,missing=3
+		3:[f13<71.5] yes=7,no=8,missing=7
+			7:leaf=-0.138455123
+			8:leaf=0.0592595115
+		4:leaf=0.185666651
+	2:[f2<70.5] yes=5,no=6,missing=5
+		5:[f6<141.5] yes=9,no=10,missing=9
+			9:leaf=-0.132371902
+			10:leaf=0.20324637
+		6:[f13<77.5] yes=11,no=12,missing=11
+			11:leaf=-0.157173127
+			12:leaf=0.0192602165
+booster[31]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f10<177.5] yes=3,no=4,missing=3
+		3:[f1<45] yes=7,no=8,missing=7
+			7:leaf=-0.128366798
+			8:leaf=0.13603273
+		4:leaf=-0.157553941
+	2:[f5<7.5] yes=5,no=6,missing=5
+		5:[f7<50.5] yes=9,no=10,missing=9
+			9:leaf=-0.127657995
+			10:leaf=0.0855555162
+		6:[f15<17.5] yes=11,no=12,missing=11
+			11:leaf=0.149035469
+			12:leaf=-0.0455292799
+booster[32]:
+0:[f9<173.5] yes=1,no=2,missing=1
+	1:[f15<19.5] yes=3,no=4,missing=3
+		3:[f14<8.5] yes=7,no=8,missing=7
+			7:leaf=-0.0449353121
+			8:leaf=0.0325817689
+		4:[f14<13.5] yes=9,no=10,missing=9
+			9:leaf=0.0718648732
+			10:leaf=-0.156614855
+	2:[f0<104.5] yes=5,no=6,missing=5
+		5:[f17<198.5] yes=11,no=12,missing=11
+			11:leaf=0.17346023
+			12:leaf=0.077826947
+		6:leaf=-0.0314191692
+booster[33]:
+0:[f14<12.5] yes=1,no=2,missing=1
+	1:[f9<134.5] yes=3,no=4,missing=3
+		3:[f6<134.5] yes=7,no=8,missing=7
+			7:leaf=-0.0504399948
+			8:leaf=0.0953899324
+		4:[f10<183.5] yes=9,no=10,missing=9
+			9:leaf=-0.104754463
+			10:leaf=0.00574079296
+	2:[f16<198.5] yes=5,no=6,missing=5
+		5:[f7<30.5] yes=11,no=12,missing=11
+			11:leaf=-0.102996625
+			12:leaf=0.126885504
+		6:[f13<61.5] yes=13,no=14,missing=13
+			13:leaf=0.0996392071
+			14:leaf=-0.147589043
+booster[34]:
+0:[f13<80.5] yes=1,no=2,missing=1
+	1:[f4<63.5] yes=3,no=4,missing=3
+		3:[f0<83.5] yes=7,no=8,missing=7
+			7:leaf=0.0355231836
+			8:leaf=-0.146468326
+		4:[f2<79.5] yes=9,no=10,missing=9
+			9:leaf=0.149909437
+			10:leaf=-0.0873554125
+	2:[f1<41.5] yes=5,no=6,missing=5
+		5:leaf=-0.147171378
+		6:[f4<70.5] yes=11,no=12,missing=11
+			11:leaf=0.183443844
+			12:leaf=0.036793042
+booster[35]:
+0:[f10<177.5] yes=1,no=2,missing=1
+	1:[f15<19.5] yes=3,no=4,missing=3
+		3:[f0<82.5] yes=7,no=8,missing=7
+			7:leaf=-0.158537462
+			8:leaf=0.0865868777
+		4:[f9<135.5] yes=9,no=10,missing=9
+			9:leaf=-0.171385229
+			10:leaf=0.0852811038
+	2:[f16<185.5] yes=5,no=6,missing=5
+		5:[f17<191.5] yes=11,no=12,missing=11
+			11:leaf=-0.120581396
+			12:leaf=0.0887090117
+		6:[f13<78.5] yes=13,no=14,missing=13
+			13:leaf=-0.158290192
+			14:leaf=-0.0237455498
+booster[36]:
+0:[f17<185.5] yes=1,no=2,missing=1
+	1:[f16<178.5] yes=3,no=4,missing=3
+		3:[f12<147.5] yes=7,no=8,missing=7
+			7:leaf=0.17313984
+			8:leaf=-0.0221792366
+		4:leaf=-0.156199336
+	2:[f4<57.5] yes=5,no=6,missing=5
+		5:[f6<121] yes=9,no=10,missing=9
+			9:leaf=-0.15356335
+			10:leaf=0.101450361
+		6:[f3<208.5] yes=11,no=12,missing=11
+			11:leaf=-0.0211382769
+			12:leaf=0.0757849514
+booster[37]:
+0:[f11<721.5] yes=1,no=2,missing=1
+	1:[f0<109.5] yes=3,no=4,missing=3
+		3:[f13<61.5] yes=5,no=6,missing=5
+			5:leaf=0.179939598
+			6:leaf=0.00213619694
+		4:leaf=0.190321803
+	2:leaf=-0.153754473
+booster[38]:
+0:[f5<8.5] yes=1,no=2,missing=1
+	1:[f11<305.5] yes=3,no=4,missing=3
+		3:[f12<171.5] yes=7,no=8,missing=7
+			7:leaf=-0.152462184
+			8:leaf=0.00767710106
+		4:[f14<7.5] yes=9,no=10,missing=9
+			9:leaf=0.0995974764
+			10:leaf=-0.0473389439
+	2:[f5<16] yes=5,no=6,missing=5
+		5:leaf=-0.151381448
+		6:leaf=0.0943136141
+booster[39]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f10<177.5] yes=3,no=4,missing=3
+		3:[f1<45] yes=7,no=8,missing=7
+			7:leaf=-0.120318703
+			8:leaf=0.119633265
+		4:leaf=-0.153012469
+	2:[f9<147.5] yes=5,no=6,missing=5
+		5:[f6<139.5] yes=9,no=10,missing=9
+			9:leaf=0.0694722533
+			10:leaf=-0.106599323
+		6:[f2<74.5] yes=11,no=12,missing=11
+			11:leaf=0.026172759
+			12:leaf=0.172263935
+booster[40]:
+0:[f9<131.5] yes=1,no=2,missing=1
+	1:[f8<17.5] yes=3,no=4,missing=3
+		3:[f14<10.5] yes=7,no=8,missing=7
+			7:leaf=-0.119754136
+			8:leaf=0.137598023
+		4:[f4<62.5] yes=9,no=10,missing=9
+			9:leaf=0.136557296
+			10:leaf=-0.0690783039
+	2:[f2<68.5] yes=5,no=6,missing=5
+		5:[f9<132.5] yes=11,no=12,missing=11
+			11:leaf=0.0340715125
+			12:leaf=-0.159543827
+		6:[f13<66.5] yes=13,no=14,missing=13
+			13:leaf=0.0648474395
+			14:leaf=-0.0116531858
+booster[41]:
+0:[f11<721.5] yes=1,no=2,missing=1
+	1:[f12<209.5] yes=3,no=4,missing=3
+		3:[f4<66.5] yes=5,no=6,missing=5
+			5:leaf=0.0148980431
+			6:leaf=-0.12430878
+		4:[f12<240.5] yes=7,no=8,missing=7
+			7:leaf=0.103810988
+			8:leaf=-0.171298191
+	2:leaf=-0.147439867
+booster[42]:
+0:[f2<76.5] yes=1,no=2,missing=1
+	1:[f11<305.5] yes=3,no=4,missing=3
+		3:[f1<43.5] yes=7,no=8,missing=7
+			7:leaf=-0.149676353
+			8:leaf=-0.00425374974
+		4:[f14<10.5] yes=9,no=10,missing=9
+			9:leaf=0.128289104
+			10:leaf=-0.0734345689
+	2:[f13<77.5] yes=5,no=6,missing=5
+		5:[f4<67.5] yes=11,no=12,missing=11
+			11:leaf=-0.162205473
+			12:leaf=0.042035304
+		6:leaf=0.150398925
+booster[43]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.149783954
+	2:[f5<8.5] yes=3,no=4,missing=3
+		3:[f11<307.5] yes=5,no=6,missing=5
+			5:leaf=0.0410564467
+			6:leaf=-0.140358865
+		4:[f12<126] yes=7,no=8,missing=7
+			7:leaf=-0.122003488
+			8:leaf=0.145678282
+booster[44]:
+0:[f0<80.5] yes=1,no=2,missing=1
+	1:[f12<145.5] yes=3,no=4,missing=3
+		3:leaf=0.202499703
+		4:leaf=-0.0588161387
+	2:[f13<76.5] yes=5,no=6,missing=5
+		5:[f17<194.5] yes=7,no=8,missing=7
+			7:leaf=0.0785354078
+			8:leaf=-0.000716930837
+		6:[f15<1.5] yes=9,no=10,missing=9
+			9:leaf=0.0889970735
+			10:leaf=-0.140041113
+booster[45]:
+0:[f15<30.5] yes=1,no=2,missing=1
+	1:[f14<12.5] yes=3,no=4,missing=3
+		3:[f9<123.5] yes=7,no=8,missing=7
+			7:leaf=0.218917713
+			8:leaf=-0.0184062459
+		4:[f16<189.5] yes=9,no=10,missing=9
+			9:leaf=0.120858297
+			10:leaf=0.0172698218
+	2:[f3<208.5] yes=5,no=6,missing=5
+		5:[f17<202.5] yes=11,no=12,missing=11
+			11:leaf=0.0740808174
+			12:leaf=0.25342983
+		6:[f3<220.5] yes=13,no=14,missing=13
+			13:leaf=-0.177831218
+			14:leaf=-0.0203296077
+booster[46]:
+0:[f4<68.5] yes=1,no=2,missing=1
+	1:[f13<73.5] yes=3,no=4,missing=3
+		3:[f2<75.5] yes=7,no=8,missing=7
+			7:leaf=-0.0086043952
+			8:leaf=-0.16642639
+		4:[f1<41.5] yes=9,no=10,missing=9
+			9:leaf=-0.136035696
+			10:leaf=0.115085468
+	2:[f2<89.5] yes=5,no=6,missing=5
+		5:[f11<323.5] yes=11,no=12,missing=11
+			11:leaf=0.0237092581
+			12:leaf=0.15554072
+		6:leaf=-0.076182045
+booster[47]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.147794813
+	2:[f15<19.5] yes=3,no=4,missing=3
+		3:[f5<7.5] yes=5,no=6,missing=5
+			5:leaf=-0.0038425629
+			6:leaf=0.106963702
+		4:[f9<135.5] yes=7,no=8,missing=7
+			7:leaf=-0.162511468
+			8:leaf=0.0657483637
+booster[48]:
+0:[f16<202.5] yes=1,no=2,missing=1
+	1:[f17<203.5] yes=3,no=4,missing=3
+		3:[f13<66.5] yes=7,no=8,missing=7
+			7:leaf=0.139993116
+			8:leaf=-0.00343782012
+		4:[f16<196.5] yes=9,no=10,missing=9
+			9:leaf=-0.150027826
+			10:leaf=-0.00498673087
+	2:[f1<41] yes=5,no=6,missing=5
+		5:leaf=0.263472319
+		6:leaf=0.0315395221
+booster[49]:
+0:[f11<721.5] yes=1,no=2,missing=1
+	1:[f0<109.5] yes=3,no=4,missing=3
+		3:[f5<4.5] yes=5,no=6,missing=5
+			5:leaf=0.156189635
+			6:leaf=0.00121650437
+		4:leaf=0.170812264
+	2:leaf=-0.142086759
+booster[50]:
+0:[f2<76.5] yes=1,no=2,missing=1
+	1:[f11<298.5] yes=3,no=4,missing=3
+		3:leaf=-0.144332618
+		4:[f15<22.5] yes=7,no=8,missing=7
+			7:leaf=0.0986860096
+			8:leaf=-0.168860242
+	2:[f13<77.5] yes=5,no=6,missing=5
+		5:[f4<67.5] yes=9,no=10,missing=9
+			9:leaf=-0.149259508
+			10:leaf=0.0306636784
+		6:[f0<101.5] yes=11,no=12,missing=11
+			11:leaf=0.0374472775
+			12:leaf=0.142307878
+booster[51]:
+0:[f10<173.5] yes=1,no=2,missing=1
+	1:[f9<127.5] yes=3,no=4,missing=3
+		3:[f10<141.5] yes=7,no=8,missing=7
+			7:leaf=0.0438759997
+			8:leaf=-0.1917779
+		4:[f12<138.5] yes=9,no=10,missing=9
+			9:leaf=0.162218794
+			10:leaf=0.019496426
+	2:[f5<9.5] yes=5,no=6,missing=5
+		5:leaf=-0.15727976
+		6:[f6<167] yes=11,no=12,missing=11
+			11:leaf=0.11712981
+			12:leaf=-0.138148546
+booster[52]:
+0:[f3<208.5] yes=1,no=2,missing=1
+	1:[f4<62.5] yes=3,no=4,missing=3
+		3:[f14<18.5] yes=7,no=8,missing=7
+			7:leaf=0.0134476712
+			8:leaf=0.210905194
+		4:[f13<67.5] yes=9,no=10,missing=9
+			9:leaf=-0.00350310444
+			10:leaf=-0.118783742
+	2:[f12<208] yes=5,no=6,missing=5
+		5:[f14<3.5] yes=11,no=12,missing=11
+			11:leaf=0.029134823
+			12:leaf=0.211078659
+		6:[f0<108.5] yes=13,no=14,missing=13
+			13:leaf=0.0360758826
+			14:leaf=-0.136217028
+booster[53]:
+0:[f13<61.5] yes=1,no=2,missing=1
+	1:[f3<170.5] yes=3,no=4,missing=3
+		3:[f15<7] yes=7,no=8,missing=7
+			7:leaf=0.0320961028
+			8:leaf=-0.00430294452
+		4:leaf=0.206752405
+	2:[f16<198.5] yes=5,no=6,missing=5
+		5:[f17<206.5] yes=9,no=10,missing=9
+			9:leaf=0.00518321944
+			10:leaf=0.206885114
+		6:[f14<1.5] yes=11,no=12,missing=11
+			11:leaf=0.00539674796
+			12:leaf=-0.178212911
+booster[54]:
+0:[f4<63.5] yes=1,no=2,missing=1
+	1:[f13<80.5] yes=3,no=4,missing=3
+		3:[f4<60.5] yes=7,no=8,missing=7
+			7:leaf=-0.151683778
+			8:leaf=-0.0339060612
+		4:[f1<41.5] yes=9,no=10,missing=9
+			9:leaf=-0.131747812
+			10:leaf=0.15337801
+	2:[f2<79.5] yes=5,no=6,missing=5
+		5:[f15<21.5] yes=11,no=12,missing=11
+			11:leaf=0.140570089
+			12:leaf=-0.0563389026
+		6:[f5<7.5] yes=13,no=14,missing=13
+			13:leaf=0.0275764521
+			14:leaf=-0.137514487
+booster[55]:
+0:[f7<42.5] yes=1,no=2,missing=1
+	1:[f3<164.5] yes=3,no=4,missing=3
+		3:leaf=0.0127258338
+		4:leaf=-0.143892244
+	2:[f15<19.5] yes=5,no=6,missing=5
+		5:[f0<82.5] yes=7,no=8,missing=7
+			7:leaf=-0.131995082
+			8:leaf=0.0611617975
+		6:[f9<140.5] yes=9,no=10,missing=9
+			9:leaf=-0.128400594
+			10:leaf=0.105731688
+booster[56]:
+0:[f1<54.5] yes=1,no=2,missing=1
+	1:[f12<211] yes=3,no=4,missing=3
+		3:[f10<195.5] yes=7,no=8,missing=7
+			7:leaf=-0.0140019776
+			8:leaf=0.0494153909
+		4:[f0<102.5] yes=9,no=10,missing=9
+			9:leaf=0.024238402
+			10:leaf=-0.138744354
+	2:[f5<9.5] yes=5,no=6,missing=5
+		5:[f15<7] yes=11,no=12,missing=11
+			11:leaf=0.109786145
+			12:leaf=-0.17430304
+		6:[f10<231.5] yes=13,no=14,missing=13
+			13:leaf=0.148924872
+			14:leaf=-0.051767163
+booster[57]:
+0:[f12<240.5] yes=1,no=2,missing=1
+	1:[f12<219.5] yes=3,no=4,missing=3
+		3:[f9<140.5] yes=5,no=6,missing=5
+			5:leaf=0.0366938524
+			6:leaf=-0.0258019138
+		4:[f9<173.5] yes=7,no=8,missing=7
+			7:leaf=0.16229929
+			8:leaf=-0.125970289
+	2:leaf=-0.161294773
+booster[58]:
+0:[f2<74.5] yes=1,no=2,missing=1
+	1:[f11<298.5] yes=3,no=4,missing=3
+		3:leaf=-0.13759847
+		4:[f9<138.5] yes=7,no=8,missing=7
+			7:leaf=-0.0296413843
+			8:leaf=0.139051631
+	2:[f10<237.5] yes=5,no=6,missing=5
+		5:[f4<66.5] yes=9,no=10,missing=9
+			9:leaf=-0.1389893
+			10:leaf=0.047032319
+		6:leaf=0.131066307
+booster[59]:
+0:[f10<173.5] yes=1,no=2,missing=1
+	1:[f0<82.5] yes=3,no=4,missing=3
+		3:leaf=-0.1499594
+		4:[f15<23.5] yes=7,no=8,missing=7
+			7:leaf=0.0575763136
+			8:leaf=-0.114798106
+	2:[f5<9.5] yes=5,no=6,missing=5
+		5:leaf=-0.153349161
+		6:[f6<167] yes=9,no=10,missing=9
+			9:leaf=0.111678682
+			10:leaf=-0.132641092
+booster[60]:
+0:[f16<202.5] yes=1,no=2,missing=1
+	1:[f17<206.5] yes=3,no=4,missing=3
+		3:[f13<66.5] yes=7,no=8,missing=7
+			7:leaf=0.0627113804
+			8:leaf=-0.00773590477
+		4:[f16<199.5] yes=9,no=10,missing=9
+			9:leaf=-0.188123584
+			10:leaf=-0.0106556658
+	2:[f1<41] yes=5,no=6,missing=5
+		5:leaf=0.223316371
+		6:leaf=0.0178670287
+booster[61]:
+0:[f13<61.5] yes=1,no=2,missing=1
+	1:[f0<93] yes=3,no=4,missing=3
+		3:[f1<38] yes=7,no=8,missing=7
+			7:leaf=0.155593842
+			8:leaf=-0.0689677745
+		4:leaf=0.210220397
+	2:[f16<196.5] yes=5,no=6,missing=5
+		5:[f17<203.5] yes=9,no=10,missing=9
+			9:leaf=0.00238436554
+			10:leaf=0.150626376
+		6:[f4<60.5] yes=11,no=12,missing=11
+			11:leaf=0.00781649444
+			12:leaf=-0.156717688
+booster[62]:
+0:[f4<63.5] yes=1,no=2,missing=1
+	1:[f13<80.5] yes=3,no=4,missing=3
+		3:[f4<60.5] yes=7,no=8,missing=7
+			7:leaf=-0.141939059
+			8:leaf=-0.0234898906
+		4:[f1<41.5] yes=9,no=10,missing=9
+			9:leaf=-0.121660009
+			10:leaf=0.14484635
+	2:[f5<7.5] yes=5,no=6,missing=5
+		5:[f15<23.5] yes=11,no=12,missing=11
+			11:leaf=0.119446598
+			12:leaf=-0.0875983685
+		6:[f2<71] yes=13,no=14,missing=13
+			13:leaf=0.0964001939
+			14:leaf=-0.138215154
+booster[63]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.139845088
+	2:[f9<147.5] yes=3,no=4,missing=3
+		3:[f6<139.5] yes=5,no=6,missing=5
+			5:leaf=0.0461647287
+			6:leaf=-0.102334291
+		4:[f10<179.5] yes=7,no=8,missing=7
+			7:leaf=0.149157152
+			8:leaf=0.0212083794
+booster[64]:
+0:[f17<198.5] yes=1,no=2,missing=1
+	1:[f17<197.5] yes=3,no=4,missing=3
+		3:[f16<188.5] yes=7,no=8,missing=7
+			7:leaf=0.0280759465
+			8:leaf=-0.0580631122
+		4:[f15<23.5] yes=9,no=10,missing=9
+			9:leaf=0.0485283472
+			10:leaf=0.233887449
+	2:[f13<67.5] yes=5,no=6,missing=5
+		5:[f17<203.5] yes=11,no=12,missing=11
+			11:leaf=0.0625775456
+			12:leaf=-0.0298607685
+		6:[f15<28.5] yes=13,no=14,missing=13
+			13:leaf=-0.138855278
+			14:leaf=0.0424731113
+booster[65]:
+0:[f11<721.5] yes=1,no=2,missing=1
+	1:[f0<109.5] yes=3,no=4,missing=3
+		3:[f5<4.5] yes=5,no=6,missing=5
+			5:leaf=0.127690837
+			6:leaf=-0.000265621667
+		4:leaf=0.156055391
+	2:leaf=-0.13417013
+booster[66]:
+0:[f13<71.5] yes=1,no=2,missing=1
+	1:[f4<68.5] yes=3,no=4,missing=3
+		3:[f2<75.5] yes=7,no=8,missing=7
+			7:leaf=-0.0111989463
+			8:leaf=-0.159965858
+		4:[f16<193.5] yes=9,no=10,missing=9
+			9:leaf=-0.0271366406
+			10:leaf=0.133395597
+	2:[f10<165.5] yes=5,no=6,missing=5
+		5:leaf=-0.156612307
+		6:[f14<10.5] yes=11,no=12,missing=11
+			11:leaf=0.0862309411
+			12:leaf=-0.0971279144
+booster[67]:
+0:[f10<173.5] yes=1,no=2,missing=1
+	1:[f9<138.5] yes=3,no=4,missing=3
+		3:[f12<138.5] yes=7,no=8,missing=7
+			7:leaf=0.0474831797
+			8:leaf=-0.11521437
+		4:[f12<167.5] yes=9,no=10,missing=9
+			9:leaf=0.150909513
+			10:leaf=-0.00359250861
+	2:[f5<9.5] yes=5,no=6,missing=5
+		5:leaf=-0.14846383
+		6:[f6<167] yes=11,no=12,missing=11
+			11:leaf=0.103930049
+			12:leaf=-0.126138672
+booster[68]:
+0:[f0<81.5] yes=1,no=2,missing=1
+	1:[f7<47.5] yes=3,no=4,missing=3
+		3:leaf=-0.0601628684
+		4:leaf=0.173440531
+	2:[f13<76.5] yes=5,no=6,missing=5
+		5:[f17<194.5] yes=7,no=8,missing=7
+			7:leaf=0.0613640286
+			8:leaf=-0.00650896318
+		6:[f15<1.5] yes=9,no=10,missing=9
+			9:leaf=0.095481284
+			10:leaf=-0.145666793
+booster[69]:
+0:[f1<34.5] yes=1,no=2,missing=1
+	1:[f3<138] yes=3,no=4,missing=3
+		3:leaf=0.25867337
+		4:leaf=-0.0066873352
+	2:[f11<261.5] yes=5,no=6,missing=5
+		5:[f5<4.5] yes=7,no=8,missing=7
+			7:leaf=0.0349810086
+			8:leaf=-0.113924444
+		6:[f2<63.5] yes=9,no=10,missing=9
+			9:leaf=0.193929046
+			10:leaf=0.00452279346
+booster[70]:
+0:[f2<76.5] yes=1,no=2,missing=1
+	1:[f11<298.5] yes=3,no=4,missing=3
+		3:leaf=-0.129581258
+		4:[f15<22.5] yes=7,no=8,missing=7
+			7:leaf=0.0788242668
+			8:leaf=-0.147561684
+	2:[f7<36.5] yes=5,no=6,missing=5
+		5:[f5<7.5] yes=9,no=10,missing=9
+			9:leaf=0.153610691
+			10:leaf=-0.134444788
+		6:[f4<68.5] yes=11,no=12,missing=11
+			11:leaf=-0.170120478
+			12:leaf=0.0376005769
+booster[71]:
+0:[f11<258.5] yes=1,no=2,missing=1
+	1:[f15<24.5] yes=3,no=4,missing=3
+		3:[f14<13.5] yes=7,no=8,missing=7
+			7:leaf=0.122577637
+			8:leaf=-0.11066962
+		4:leaf=-0.153406978
+	2:[f5<7.5] yes=5,no=6,missing=5
+		5:[f4<52.5] yes=9,no=10,missing=9
+			9:leaf=0.0944094062
+			10:leaf=-0.142225683
+		6:[f7<42.5] yes=11,no=12,missing=11
+			11:leaf=-0.111681089
+			12:leaf=0.0690246522
+booster[72]:
+0:[f3<203.5] yes=1,no=2,missing=1
+	1:[f4<62.5] yes=3,no=4,missing=3
+		3:[f9<171.5] yes=7,no=8,missing=7
+			7:leaf=0.000828060496
+			8:leaf=0.122335084
+		4:[f2<77.5] yes=9,no=10,missing=9
+			9:leaf=-0.153538346
+			10:leaf=-0.0311976727
+	2:[f0<108.5] yes=5,no=6,missing=5
+		5:[f7<35.5] yes=11,no=12,missing=11
+			11:leaf=0.0702126697
+			12:leaf=-0.121854484
+		6:[f16<192.5] yes=13,no=14,missing=13
+			13:leaf=-0.132110536
+			14:leaf=0.0277104024
+booster[73]:
+0:[f12<240.5] yes=1,no=2,missing=1
+	1:[f12<219.5] yes=3,no=4,missing=3
+		3:[f4<61.5] yes=5,no=6,missing=5
+			5:leaf=0.0232136231
+			6:leaf=-0.0295300335
+		4:[f9<173.5] yes=7,no=8,missing=7
+			7:leaf=0.13197957
+			8:leaf=-0.113198712
+	2:leaf=-0.152636737
+booster[74]:
+0:[f2<74.5] yes=1,no=2,missing=1
+	1:[f9<138.5] yes=3,no=4,missing=3
+		3:[f16<189.5] yes=7,no=8,missing=7
+			7:leaf=-0.167893901
+			8:leaf=0.0459466204
+		4:[f11<308] yes=9,no=10,missing=9
+			9:leaf=-0.066373311
+			10:leaf=0.128376141
+	2:[f7<36.5] yes=5,no=6,missing=5
+		5:[f5<7.5] yes=11,no=12,missing=11
+			11:leaf=0.147976831
+			12:leaf=-0.131734759
+		6:[f4<66.5] yes=13,no=14,missing=13
+			13:leaf=-0.148474947
+			14:leaf=0.0695700347
+booster[75]:
+0:[f7<41.5] yes=1,no=2,missing=1
+	1:leaf=-0.133196861
+	2:[f9<143.5] yes=3,no=4,missing=3
+		3:[f11<285] yes=5,no=6,missing=5
+			5:leaf=0.0241767596
+			6:leaf=-0.121589199
+		4:[f16<181.5] yes=7,no=8,missing=7
+			7:leaf=-0.0894925445
+			8:leaf=0.10826584
+booster[76]:
+0:[f0<81.5] yes=1,no=2,missing=1
+	1:[f7<47.5] yes=3,no=4,missing=3
+		3:leaf=-0.0475220717
+		4:leaf=0.163869977
+	2:[f2<65.5] yes=5,no=6,missing=5
+		5:[f14<15.5] yes=7,no=8,missing=7
+			7:leaf=-0.129294395
+			8:leaf=0.152759969
+		6:[f0<88.5] yes=9,no=10,missing=9
+			9:leaf=0.0663383231
+			10:leaf=-0.00464523304
+booster[77]:
+0:[f13<61.5] yes=1,no=2,missing=1
+	1:[f3<170.5] yes=3,no=4,missing=3
+		3:[f2<67.5] yes=7,no=8,missing=7
+			7:leaf=0.024102157
+			8:leaf=-0.00401471881
+		4:leaf=0.164007276
+	2:[f16<198.5] yes=5,no=6,missing=5
+		5:[f1<34.5] yes=9,no=10,missing=9
+			9:leaf=0.221709743
+			10:leaf=0.00451103924
+		6:[f12<178.5] yes=11,no=12,missing=11
+			11:leaf=-0.160208195
+			12:leaf=-0.0356491767
+booster[78]:
+0:[f14<9.5] yes=1,no=2,missing=1
+	1:[f9<133.5] yes=3,no=4,missing=3
+		3:[f4<67.5] yes=7,no=8,missing=7
+			7:leaf=-0.134745345
+			8:leaf=0.0717164055
+		4:[f2<73.5] yes=9,no=10,missing=9
+			9:leaf=0.115290835
+			10:leaf=-0.0267254096
+	2:[f15<1.5] yes=5,no=6,missing=5
+		5:leaf=0.0320176631
+		6:[f4<66.5] yes=11,no=12,missing=11
+			11:leaf=-0.144812867
+			12:leaf=-0.0138279703
+booster[79]:
+0:[f11<218.5] yes=1,no=2,missing=1
+	1:[f7<58.5] yes=3,no=4,missing=3
+		3:[f9<124.5] yes=7,no=8,missing=7
+			7:leaf=0.050282035
+			8:leaf=0.200526372
+		4:leaf=-0.140620783
+	2:[f5<6.5] yes=5,no=6,missing=5
+		5:[f9<137.5] yes=9,no=10,missing=9
+			9:leaf=-0.146406487
+			10:leaf=-0.0101466049
+		6:[f10<177.5] yes=11,no=12,missing=11
+			11:leaf=0.0395404883
+			12:leaf=-0.104710214

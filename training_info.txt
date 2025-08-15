@@ -1,0 +1,44 @@
+################## adult ##################
+DT, Train acc(mse): 0.8599288511248177
+DT, Test acc(mse): 0.86539052103593
+DT, Depth: 7
+DT, Number of nodes: 69
+################## compas ##################
+DT, Train acc(mse): 0.6996151509013571
+DT, Test acc(mse): 0.6850202429149798
+DT, Depth: 7
+DT, Number of nodes: 203
+################## recidivism ##################
+DT, Train acc(mse): 0.6694931966081641
+DT, Test acc(mse): 0.612776025236593
+DT, Depth: 7
+DT, Number of nodes: 237
+################## openstack ##################
+DT, Train acc(mse): 0.885397936973597
+DT, Test acc(mse): 0.8841786525359576
+DT, Depth: 7
+DT, Number of nodes: 117
+################## qt ##################
+DT, Train acc(mse): 0.9273254496851071
+DT, Test acc(mse): 0.926060166727075
+DT, Depth: 7
+DT, Number of nodes: 61
+################## auto-mpg ##################
+DT, Train acc(mse): 1.8920023942856465
+DT, Test acc(mse): 10.762913863678648
+DT, Depth: 7
+DT, Number of nodes: 183
+################## boston_house_prices ##################
+DT, Train acc(mse): 3.2069866354007392
+DT, Test acc(mse): 30.117918530875855
+DT, Depth: 7
+DT, Number of nodes: 147
+################## diabetes ##################
+Train accuracy: 86.00%
+Test accuracy: 75.00%
+################## vehicle ##################
+Train accuracy: 91.00%
+Test accuracy: 77.00%
+################## wine-recognition ##################
+Train accuracy: 100.00%
+Test accuracy: 97.00%

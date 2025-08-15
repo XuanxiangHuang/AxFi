@@ -1,0 +1,3 @@
+diabetes & 0.039 & 0.001
+vehicle & 0.320 & 0.006
+wine-recognition & 0.132 & 0.003

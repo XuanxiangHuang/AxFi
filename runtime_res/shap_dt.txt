@@ -1,0 +1,5 @@
+adult & 1312.561 & 26.251
+compas & 243.750 & 4.875
+recidivism & 1298.936 & 25.979
+auto-mpg & 75.289 & 1.506
+boston_house_prices & 869.144 & 17.383
